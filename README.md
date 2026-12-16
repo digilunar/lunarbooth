@@ -96,12 +96,12 @@ renderer/js/screens/  Dashboard, Editor, Editor Template, Template, Booth, Galer
 
 Lunarbooth gratis dan open source (lisensi MIT). Jika aplikasi ini bermanfaat, dukungan Anda sangat berarti untuk pengembangan selanjutnya.
 
-**Donasi via QRIS** (semua e-wallet & mobile banking: GoPay, OVO, DANA, ShopeePay, BCA, dll):
+**Donasi via QRIS** (semua e-wallet & mobile banking: GoPay, OVO, DANA, ShopeePay, BCA, dll) — klik gambar untuk membuka/unduh QR dalam ukuran penuh:
 
 <p>
-  <img src="docs/donasi/qris.png" alt="QRIS Donasi Lunarbooth" width="200" />
+  <a href="https://digilunar.eu.org/qris-digilunar.jpg">
+    <img src="https://digilunar.eu.org/qris-digilunar.jpg" alt="QRIS Donasi Lunarbooth" width="200" />
+  </a>
 </p>
-
-> 💡 Atau donasi lewat tautan: **[saweria.co/digilunar](https://saweria.co/digilunar)** *(ganti dengan tautan Anda sendiri)*
 
 Terima kasih kepada semua pendukung 🙏
