@@ -1,6 +1,16 @@
 # Lunarbooth
 
+[English](README.en.md) · **Bahasa Indonesia**
+
 Aplikasi photobooth multi-event untuk **Windows** (Electron) dan **iPad/iPhone** (Capacitor), terinspirasi alur kerja dslrBooth/LumaBooth.
+
+## Tangkapan Layar
+
+| Layar selamat datang | Editor layar | Template cetak |
+|---|---|---|
+| ![Layar selamat datang](docs/preview/welcome-fm-night-landscape.png) | ![Editor layar](docs/preview/editor-layar.png) | ![Template cetak](docs/preview/print-fm-night.jpg) |
+
+Contoh tema: **Fun Match Badminton** — Night Court, Daylight, dan Smash Comic (lihat `docs/preview/` untuk semuanya).
 
 ## Fitur
 
@@ -96,12 +106,8 @@ renderer/js/screens/  Dashboard, Editor, Editor Template, Template, Booth, Galer
 
 Lunarbooth gratis dan open source (lisensi MIT). Jika aplikasi ini bermanfaat, dukungan Anda sangat berarti untuk pengembangan selanjutnya.
 
-**Donasi via QRIS** (semua e-wallet & mobile banking: GoPay, OVO, DANA, ShopeePay, BCA, dll) — klik gambar untuk membuka/unduh QR dalam ukuran penuh:
+**Donasi via QRIS** (semua e-wallet & mobile banking: GoPay, OVO, DANA, ShopeePay, BCA, dll) — klik tombol untuk membuka QR:
 
-<p>
-  <a href="https://digilunar.eu.org/qris-digilunar.jpg">
-    <img src="https://digilunar.eu.org/qris-digilunar.jpg" alt="QRIS Donasi Lunarbooth" width="200" />
-  </a>
-</p>
+<a href="https://digilunar.eu.org/qris-digilunar.jpg"><img src="https://img.shields.io/badge/%E2%98%95_Donasi_via_QRIS-Buka_QR-orange?style=for-the-badge" alt="Donasi via QRIS"></a>
 
 Terima kasih kepada semua pendukung 🙏
