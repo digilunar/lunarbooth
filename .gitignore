@@ -1,0 +1,19 @@
+node_modules/
+dist/
+ios/App/Pods/
+ios/App/App/public/
+renderer/vendor/
+*.log
+
+# secrets & konfigurasi lokal — jangan pernah di-commit
+.env
+server/.env
+
+# hasil build
+android/app/build/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/cordova*
+
+# tooling lokal
+.claude/

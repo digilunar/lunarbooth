@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+# guest photo pages & albums are private links
+Disallow: /s/
+Disallow: /a/
+Disallow: /api/

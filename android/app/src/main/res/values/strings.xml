@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Lunarbooth</string>
+    <string name="title_activity_main">Lunarbooth</string>
+    <string name="package_name">id.digilunar.booth</string>
+    <string name="custom_url_scheme">id.digilunar.booth</string>
+</resources>

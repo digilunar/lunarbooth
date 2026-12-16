@@ -1,0 +1,20 @@
+{
+  "name": "lunarbooth-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Digilunar Booth cloud: accounts, template/event sync, photo hosting & guest share pages.",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "migrate": "node src/migrate.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "mysql2": "^3.11.0",
+    "nodemailer": "^7.0.13"
+  }
+}
